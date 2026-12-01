@@ -16,6 +16,19 @@
 
 ---
 
+## 📂 Browse the repository
+
+| Collection | What you’ll find here |
+| --- | --- |
+| [Code projects](projects/README.md) | Applications, scripts and libraries |
+| [AI skills](skills/README.md) | Reusable workflows for AI assistants |
+| [Prompts](prompts/README.md) | Ready-to-copy instructions with examples |
+| [Shared resources](resources/README.md) | Guides, templates and reference material |
+
+To add an item, start with the [contribution guide](CONTRIBUTING.md).
+
+---
+
 ## 📖 About Us
 
 **Projects For All (PFA)** is an independent open-source initiative dedicated to developing accessible, innovative, and practical technological solutions.
@@ -47,24 +60,6 @@ Projects For All aims to develop solutions across multiple technological areas:
 | Developer Tools | Utilities designed to improve development workflows |
 | Community Solutions | Technology focused on real-world community needs |
 | Engineering | Computational and technical solutions for engineering |
-
-## 📂 Repository Structure
-
-Planned repository organization:
-
-```text
-Projects-For-All/
-├── projects/
-├── tools/
-├── documentation/
-├── resources/
-├── README.md
-├── CONTRIBUTING.md
-├── CODE_OF_CONDUCT.md
-├── SECURITY.md
-├── ROADMAP.md
-└── LICENSE
-```
 
 ## 🗺️ Roadmap
 
